@@ -7,6 +7,7 @@ plugins {
 
 android {
     namespace = "com.v2ray.ang"
+    ndkVersion = "30.0.16248370"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -14,11 +15,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.v2ray.ang"
+        applicationId = "com.zizo.tunnel"
         minSdk = 24
         targetSdk = 37
         versionCode = 764
-        versionName = "2.4.4"
+        versionName = "1.0"
 
         val abiFilterList = (properties["ABI_FILTERS"] as? String)?.split(';')
         splits {
